@@ -1,0 +1,966 @@
+{
+  "users": [
+    {
+      "id": "alex",
+      "name": "Alex Chen",
+      "avatar": "AC",
+      "avatarColor": "#00d4aa",
+      "role": "College Student",
+      "income": 3200,
+      "categories": [
+        {
+          "id": "c1",
+          "name": "Food",
+          "icon": "🍔",
+          "budget": 270,
+          "color": "#00d4aa",
+          "spent": 87.6
+        },
+        {
+          "id": "c2",
+          "name": "Groceries",
+          "icon": "🛒",
+          "budget": 240,
+          "color": "#3b82f6",
+          "spent": 158.4
+        },
+        {
+          "id": "c3",
+          "name": "Transportation",
+          "icon": "🚗",
+          "budget": 140,
+          "color": "#f59e0b",
+          "spent": 69.3
+        },
+        {
+          "id": "c4",
+          "name": "Entertainment",
+          "icon": "🎬",
+          "budget": 70,
+          "color": "#a78bfa",
+          "spent": 24
+        },
+        {
+          "id": "c5",
+          "name": "Utilities",
+          "icon": "⚡",
+          "budget": 110,
+          "color": "#06b6d4",
+          "spent": 89
+        },
+        {
+          "id": "c6",
+          "name": "Subscriptions",
+          "icon": "📱",
+          "budget": 45,
+          "color": "#f472b6",
+          "spent": 43.47
+        }
+      ],
+      "transactions": [
+        {
+          "id": "id_5001",
+          "date": "Apr 9",
+          "desc": "Suhail",
+          "cat": "Food",
+          "amt": -24.5
+        },
+        {
+          "id": "id_5000",
+          "date": "Apr 9",
+          "desc": "Pay Suhail Back",
+          "cat": "Food",
+          "amt": -24.5
+        },
+        {
+          "id": 1,
+          "date": "Apr 1",
+          "desc": "Rent",
+          "cat": "Rent",
+          "amt": -1100
+        },
+        {
+          "id": 2,
+          "date": "Apr 2",
+          "desc": "Shell Gas",
+          "cat": "Transportation",
+          "amt": -48
+        },
+        {
+          "id": 3,
+          "date": "Apr 2",
+          "desc": "Netflix",
+          "cat": "Subscriptions",
+          "amt": -15.49
+        },
+        {
+          "id": 4,
+          "date": "Apr 3",
+          "desc": "Chipotle",
+          "cat": "Food",
+          "amt": -14.25
+        },
+        {
+          "id": 5,
+          "date": "Apr 5",
+          "desc": "Uber",
+          "cat": "Transportation",
+          "amt": -11.8
+        },
+        {
+          "id": 6,
+          "date": "Apr 6",
+          "desc": "Whole Foods",
+          "cat": "Groceries",
+          "amt": -51.2
+        },
+        {
+          "id": 7,
+          "date": "Apr 7",
+          "desc": "Regal Cinemas",
+          "cat": "Entertainment",
+          "amt": -24
+        },
+        {
+          "id": 8,
+          "date": "Apr 8",
+          "desc": "Electric Bill",
+          "cat": "Utilities",
+          "amt": -89
+        },
+        {
+          "id": 9,
+          "date": "Apr 9",
+          "desc": "Shake Shack",
+          "cat": "Food",
+          "amt": -17.6
+        },
+        {
+          "id": 10,
+          "date": "Apr 10",
+          "desc": "Kroger",
+          "cat": "Groceries",
+          "amt": -44.8
+        },
+        {
+          "id": 11,
+          "date": "Apr 11",
+          "desc": "Spotify",
+          "cat": "Subscriptions",
+          "amt": -9.99
+        },
+        {
+          "id": 12,
+          "date": "Apr 12",
+          "desc": "Starbucks",
+          "cat": "Food",
+          "amt": -6.75
+        }
+      ],
+      "goals": [
+        {
+          "id": "g1",
+          "name": "Emergency Fund",
+          "icon": "🛡️",
+          "target": 2000,
+          "current": 640,
+          "monthly": 200,
+          "color": "#00d4aa"
+        },
+        {
+          "id": "g2",
+          "name": "Europe Trip",
+          "icon": "✈️",
+          "target": 1500,
+          "current": 375,
+          "monthly": 125,
+          "color": "#a78bfa"
+        },
+        {
+          "id": "g3",
+          "name": "New Laptop",
+          "icon": "💻",
+          "target": 800,
+          "current": 320,
+          "monthly": 80,
+          "color": "#3b82f6"
+        }
+      ],
+      "alertSettings": {
+        "lowBalanceFloorPct": 15,
+        "marketAlertThreshold": 4,
+        "purchaseReviewLimit": 50,
+        "blockDiscretionaryOnLowBalance": true
+      },
+      "recommendationDecisions": {
+        "Food": {
+          "status": "accepted",
+          "recommendedBudget": 270,
+          "decidedAt": "2026-04-09T05:37:10.722Z"
+        },
+        "Groceries": {
+          "status": "accepted",
+          "recommendedBudget": 240,
+          "decidedAt": "2026-04-09T05:37:11.773Z"
+        },
+        "Transportation": {
+          "status": "accepted",
+          "recommendedBudget": 140,
+          "decidedAt": "2026-04-09T05:37:13.064Z"
+        },
+        "Entertainment": {
+          "status": "accepted",
+          "recommendedBudget": 70,
+          "decidedAt": "2026-04-09T05:37:34.335Z"
+        },
+        "Utilities": {
+          "status": "denied",
+          "recommendedBudget": 120,
+          "decidedAt": "2026-04-09T05:37:15.279Z"
+        },
+        "Subscriptions": {
+          "status": "denied",
+          "recommendedBudget": 50,
+          "decidedAt": "2026-04-09T05:37:16.030Z"
+        }
+      }
+    },
+    {
+      "id": "jordan",
+      "name": "Jordan Rivera",
+      "avatar": "JR",
+      "avatarColor": "#a78bfa",
+      "role": "Gig Worker",
+      "income": 2600,
+      "categories": [
+        {
+          "id": "c1",
+          "name": "Food",
+          "icon": "🍔",
+          "budget": 200,
+          "color": "#00d4aa",
+          "spent": 112
+        },
+        {
+          "id": "c2",
+          "name": "Groceries",
+          "icon": "🛒",
+          "budget": 160,
+          "color": "#3b82f6",
+          "spent": 98
+        },
+        {
+          "id": "c3",
+          "name": "Transportation",
+          "icon": "🚗",
+          "budget": 280,
+          "color": "#f59e0b",
+          "spent": 241.5
+        },
+        {
+          "id": "c4",
+          "name": "Phone Bill",
+          "icon": "📱",
+          "budget": 65,
+          "color": "#f472b6",
+          "spent": 65
+        },
+        {
+          "id": "c5",
+          "name": "Utilities",
+          "icon": "⚡",
+          "budget": 95,
+          "color": "#06b6d4",
+          "spent": 72
+        },
+        {
+          "id": "c6",
+          "name": "Coffee",
+          "icon": "☕",
+          "budget": 40,
+          "color": "#f97316",
+          "spent": 38.5
+        },
+        {
+          "id": "id_5001",
+          "name": "Electronics",
+          "icon": "âš¡",
+          "budget": 100,
+          "spent": 0,
+          "color": "#00d4aa"
+        }
+      ],
+      "transactions": [
+        {
+          "id": 1,
+          "date": "Apr 1",
+          "desc": "Rent",
+          "cat": "Rent",
+          "amt": -900
+        },
+        {
+          "id": 2,
+          "date": "Apr 2",
+          "desc": "Shell Gas",
+          "cat": "Transportation",
+          "amt": -62
+        },
+        {
+          "id": 3,
+          "date": "Apr 4",
+          "desc": "Uber Eats",
+          "cat": "Food",
+          "amt": -28.4
+        },
+        {
+          "id": 4,
+          "date": "Apr 5",
+          "desc": "Shell Gas",
+          "cat": "Transportation",
+          "amt": -58.5
+        },
+        {
+          "id": 5,
+          "date": "Apr 6",
+          "desc": "Starbucks",
+          "cat": "Coffee",
+          "amt": -12.5
+        },
+        {
+          "id": 6,
+          "date": "Apr 7",
+          "desc": "Kroger",
+          "cat": "Groceries",
+          "amt": -56
+        },
+        {
+          "id": 7,
+          "date": "Apr 9",
+          "desc": "Shell Gas",
+          "cat": "Transportation",
+          "amt": -61
+        },
+        {
+          "id": 8,
+          "date": "Apr 10",
+          "desc": "Electric Bill",
+          "cat": "Utilities",
+          "amt": -72
+        },
+        {
+          "id": 9,
+          "date": "Apr 11",
+          "desc": "DoorDash",
+          "cat": "Food",
+          "amt": -34.2
+        },
+        {
+          "id": 10,
+          "date": "Apr 12",
+          "desc": "Starbucks",
+          "cat": "Coffee",
+          "amt": -9.75
+        }
+      ],
+      "goals": [
+        {
+          "id": "g1",
+          "name": "Emergency Fund",
+          "icon": "🛡️",
+          "target": 3000,
+          "current": 420,
+          "monthly": 150,
+          "color": "#00d4aa"
+        },
+        {
+          "id": "g2",
+          "name": "Car Repair",
+          "icon": "🔧",
+          "target": 600,
+          "current": 180,
+          "monthly": 100,
+          "color": "#f59e0b"
+        }
+      ],
+      "alertSettings": {
+        "lowBalanceFloorPct": 15,
+        "marketAlertThreshold": 4,
+        "purchaseReviewLimit": 50,
+        "blockDiscretionaryOnLowBalance": true
+      },
+      "recommendationDecisions": {}
+    },
+    {
+      "id": "sam",
+      "name": "Sam Park",
+      "avatar": "SP",
+      "avatarColor": "#3b82f6",
+      "role": "Young Professional",
+      "income": 5800,
+      "categories": [
+        {
+          "id": "c1",
+          "name": "Dining Out",
+          "icon": "🍔",
+          "budget": 450,
+          "color": "#00d4aa",
+          "spent": 218
+        },
+        {
+          "id": "c2",
+          "name": "Groceries",
+          "icon": "🛒",
+          "budget": 300,
+          "color": "#3b82f6",
+          "spent": 187
+        },
+        {
+          "id": "c3",
+          "name": "Transportation",
+          "icon": "🚗",
+          "budget": 200,
+          "color": "#f59e0b",
+          "spent": 145
+        },
+        {
+          "id": "c4",
+          "name": "Entertainment",
+          "icon": "🎬",
+          "budget": 200,
+          "color": "#a78bfa",
+          "spent": 168
+        },
+        {
+          "id": "c5",
+          "name": "Utilities",
+          "icon": "⚡",
+          "budget": 180,
+          "color": "#06b6d4",
+          "spent": 134
+        },
+        {
+          "id": "c6",
+          "name": "Subscriptions",
+          "icon": "📱",
+          "budget": 120,
+          "color": "#f472b6",
+          "spent": 89.47
+        },
+        {
+          "id": "c7",
+          "name": "Fitness",
+          "icon": "🏋️",
+          "budget": 80,
+          "color": "#84cc16",
+          "spent": 80
+        },
+        {
+          "id": "c8",
+          "name": "Travel Fund",
+          "icon": "✈️",
+          "budget": 300,
+          "color": "#a78bfa",
+          "spent": 0
+        }
+      ],
+      "transactions": [
+        {
+          "id": 1,
+          "date": "Apr 1",
+          "desc": "Rent",
+          "cat": "Rent",
+          "amt": -2100
+        },
+        {
+          "id": 2,
+          "date": "Apr 2",
+          "desc": "Whole Foods",
+          "cat": "Groceries",
+          "amt": -89
+        },
+        {
+          "id": 3,
+          "date": "Apr 3",
+          "desc": "Equinox",
+          "cat": "Fitness",
+          "amt": -80
+        },
+        {
+          "id": 4,
+          "date": "Apr 4",
+          "desc": "Uber",
+          "cat": "Transportation",
+          "amt": -24.5
+        },
+        {
+          "id": 5,
+          "date": "Apr 5",
+          "desc": "Netflix+HBO",
+          "cat": "Subscriptions",
+          "amt": -38.97
+        },
+        {
+          "id": 6,
+          "date": "Apr 6",
+          "desc": "Nobu Restaurant",
+          "cat": "Dining Out",
+          "amt": -112
+        },
+        {
+          "id": 7,
+          "date": "Apr 8",
+          "desc": "Concert Tickets",
+          "cat": "Entertainment",
+          "amt": -168
+        },
+        {
+          "id": 8,
+          "date": "Apr 9",
+          "desc": "Shell Gas",
+          "cat": "Transportation",
+          "amt": -68
+        },
+        {
+          "id": 9,
+          "date": "Apr 10",
+          "desc": "Trader Joe's",
+          "cat": "Groceries",
+          "amt": -98
+        },
+        {
+          "id": 10,
+          "date": "Apr 11",
+          "desc": "Spotify+Apple",
+          "cat": "Subscriptions",
+          "amt": -50.5
+        }
+      ],
+      "goals": [
+        {
+          "id": "g1",
+          "name": "Emergency Fund",
+          "icon": "🛡️",
+          "target": 15000,
+          "current": 8200,
+          "monthly": 500,
+          "color": "#00d4aa"
+        },
+        {
+          "id": "g2",
+          "name": "Japan Trip",
+          "icon": "✈️",
+          "target": 4000,
+          "current": 1800,
+          "monthly": 300,
+          "color": "#a78bfa"
+        },
+        {
+          "id": "g3",
+          "name": "Investments",
+          "icon": "📈",
+          "target": 10000,
+          "current": 3500,
+          "monthly": 400,
+          "color": "#3b82f6"
+        },
+        {
+          "id": "g4",
+          "name": "Home Down Pmt",
+          "icon": "🏠",
+          "target": 50000,
+          "current": 6200,
+          "monthly": 600,
+          "color": "#f59e0b"
+        }
+      ],
+      "alertSettings": {
+        "lowBalanceFloorPct": 15,
+        "marketAlertThreshold": 4,
+        "purchaseReviewLimit": 50,
+        "blockDiscretionaryOnLowBalance": true
+      },
+      "recommendationDecisions": {}
+    },
+    {
+      "id": "taylor",
+      "name": "Taylor Morgan",
+      "avatar": "TM",
+      "avatarColor": "#f59e0b",
+      "role": "Part-Time Worker",
+      "income": 1750,
+      "categories": [
+        {
+          "id": "c1",
+          "name": "Food",
+          "icon": "🍔",
+          "budget": 150,
+          "color": "#00d4aa",
+          "spent": 94.3
+        },
+        {
+          "id": "c2",
+          "name": "Groceries",
+          "icon": "🛒",
+          "budget": 120,
+          "color": "#3b82f6",
+          "spent": 86.4
+        },
+        {
+          "id": "c3",
+          "name": "Transportation",
+          "icon": "🚗",
+          "budget": 80,
+          "color": "#f59e0b",
+          "spent": 71
+        },
+        {
+          "id": "c4",
+          "name": "Phone",
+          "icon": "📱",
+          "budget": 45,
+          "color": "#f472b6",
+          "spent": 45
+        },
+        {
+          "id": "c5",
+          "name": "Utilities",
+          "icon": "⚡",
+          "budget": 70,
+          "color": "#06b6d4",
+          "spent": 58
+        }
+      ],
+      "transactions": [
+        {
+          "id": 1,
+          "date": "Apr 1",
+          "desc": "Rent",
+          "cat": "Rent",
+          "amt": -650
+        },
+        {
+          "id": 2,
+          "date": "Apr 3",
+          "desc": "Aldi",
+          "cat": "Groceries",
+          "amt": -42
+        },
+        {
+          "id": 3,
+          "date": "Apr 4",
+          "desc": "Bus Pass",
+          "cat": "Transportation",
+          "amt": -35
+        },
+        {
+          "id": 4,
+          "date": "Apr 5",
+          "desc": "McDonald's",
+          "cat": "Food",
+          "amt": -9.8
+        },
+        {
+          "id": 5,
+          "date": "Apr 7",
+          "desc": "Electric Bill",
+          "cat": "Utilities",
+          "amt": -58
+        },
+        {
+          "id": 6,
+          "date": "Apr 8",
+          "desc": "Aldi",
+          "cat": "Groceries",
+          "amt": -44.4
+        },
+        {
+          "id": 7,
+          "date": "Apr 9",
+          "desc": "Gas",
+          "cat": "Transportation",
+          "amt": -36
+        },
+        {
+          "id": 8,
+          "date": "Apr 10",
+          "desc": "Taco Bell",
+          "cat": "Food",
+          "amt": -14.5
+        },
+        {
+          "id": 9,
+          "date": "Apr 11",
+          "desc": "Phone Bill",
+          "cat": "Phone",
+          "amt": -45
+        }
+      ],
+      "goals": [
+        {
+          "id": "g1",
+          "name": "Emergency Fund",
+          "icon": "🛡️",
+          "target": 1000,
+          "current": 120,
+          "monthly": 50,
+          "color": "#00d4aa"
+        },
+        {
+          "id": "g2",
+          "name": "New Laptop",
+          "icon": "💻",
+          "target": 500,
+          "current": 75,
+          "monthly": 40,
+          "color": "#3b82f6"
+        }
+      ],
+      "alertSettings": {
+        "lowBalanceFloorPct": 15,
+        "marketAlertThreshold": 4,
+        "purchaseReviewLimit": 50,
+        "blockDiscretionaryOnLowBalance": true
+      },
+      "recommendationDecisions": {}
+    },
+    {
+      "id": "id_5526",
+      "name": "Suhail Jones",
+      "avatar": "SJ",
+      "avatarColor": "#f59e0b",
+      "role": "College Student",
+      "income": 2500,
+      "categories": [
+        {
+          "id": "id_5002",
+          "name": "Food",
+          "icon": "ðŸ”",
+          "budget": 100,
+          "color": "#00d4aa",
+          "spent": 50
+        },
+        {
+          "id": "id_5003",
+          "name": "Groceries",
+          "icon": "ðŸ›’",
+          "budget": 335,
+          "color": "#3b82f6",
+          "spent": 0
+        },
+        {
+          "id": "id_5004",
+          "name": "Transportation",
+          "icon": "ðŸš—",
+          "budget": 115,
+          "color": "#f59e0b",
+          "spent": 0
+        },
+        {
+          "id": "id_5145",
+          "name": "Studies",
+          "icon": "ðŸ“š",
+          "budget": 50,
+          "color": "#a78bfa",
+          "spent": 0
+        },
+        {
+          "id": "id_5150",
+          "name": "Gaming",
+          "icon": "ðŸŽ®",
+          "budget": 50,
+          "color": "#f472b6",
+          "spent": 0
+        },
+        {
+          "id": "id_5163",
+          "name": "Medicine",
+          "icon": "ðŸ’Š",
+          "budget": 15,
+          "color": "#06b6d4",
+          "spent": 0
+        },
+        {
+          "id": "id_5452",
+          "name": "Rent",
+          "icon": "ðŸ ",
+          "budget": 1000,
+          "color": "#f97316",
+          "spent": 800
+        }
+      ],
+      "transactions": [
+        {
+          "id": "id_5531",
+          "date": "Apr 9",
+          "desc": "Rent",
+          "cat": "Rent",
+          "amt": -800
+        },
+        {
+          "id": "id_5530",
+          "date": "Apr 9",
+          "desc": "Whole Foods",
+          "cat": "Food",
+          "amt": -50
+        }
+      ],
+      "goals": [
+        {
+          "id": "id_5005",
+          "name": "Emergency Fund",
+          "icon": "ðŸ›¡ï¸",
+          "target": 100,
+          "current": 20,
+          "monthly": 10,
+          "color": "#00d4aa"
+        }
+      ],
+      "alertSettings": {
+        "lowBalanceFloorPct": 15,
+        "marketAlertThreshold": 4,
+        "purchaseReviewLimit": 50,
+        "blockDiscretionaryOnLowBalance": true
+      },
+      "recommendationDecisions": {
+        "Transportation": {
+          "status": "accepted",
+          "recommendedBudget": 115,
+          "decidedAt": "2026-04-09T05:40:01.639Z"
+        },
+        "Groceries": {
+          "status": "accepted",
+          "recommendedBudget": 335,
+          "decidedAt": "2026-04-09T05:40:02.345Z"
+        }
+      }
+    },
+    {
+      "id": "id_5331",
+      "name": "Brady/Aiden",
+      "avatar": "B",
+      "avatarColor": "#00d4aa",
+      "role": "College Student",
+      "income": 3000,
+      "categories": [
+        {
+          "id": "id_5002",
+          "name": "Food",
+          "icon": "ðŸ”",
+          "budget": 100,
+          "color": "#00d4aa",
+          "spent": 0
+        },
+        {
+          "id": "id_5003",
+          "name": "Groceries",
+          "icon": "ðŸ›’",
+          "budget": 150,
+          "color": "#3b82f6",
+          "spent": 0
+        },
+        {
+          "id": "id_5004",
+          "name": "Transportation",
+          "icon": "ðŸš—",
+          "budget": 60,
+          "color": "#f59e0b",
+          "spent": 0
+        },
+        {
+          "id": "id_5121",
+          "name": "Going Our",
+          "icon": "ðŸº",
+          "budget": 100,
+          "color": "#a78bfa",
+          "spent": 0
+        }
+      ],
+      "transactions": [],
+      "goals": [
+        {
+          "id": "id_5005",
+          "name": "Greece",
+          "icon": "âœˆï¸",
+          "target": 4000,
+          "current": 500,
+          "monthly": 250,
+          "color": "#00d4aa"
+        }
+      ],
+      "alertSettings": {
+        "lowBalanceFloorPct": 15,
+        "marketAlertThreshold": 4,
+        "purchaseReviewLimit": 50,
+        "blockDiscretionaryOnLowBalance": true
+      },
+      "recommendationDecisions": {}
+    }
+  ],
+  "externalSignals": [
+    {
+      "id": 1,
+      "label": "Gas prices",
+      "delta": 8,
+      "icon": "gas",
+      "affect": "Transportation",
+      "reason": "Regional fuel price benchmarks moved higher after tighter refinery supply and commuter demand. Latest daily pulse updated Apr 9.",
+      "live": true,
+      "severity": "high",
+      "updatedAt": "2026-04-09T22:27:16.916Z",
+      "market": "US student cost index",
+      "cadence": "daily"
+    },
+    {
+      "id": 2,
+      "label": "Grocery prices",
+      "delta": 4,
+      "icon": "groceries",
+      "affect": "Groceries",
+      "reason": "Food-at-home costs climbed across produce, dairy, and prepared staples. Latest daily pulse updated Apr 9.",
+      "live": true,
+      "severity": "low",
+      "updatedAt": "2026-04-09T22:27:16.916Z",
+      "market": "US student cost index",
+      "cadence": "daily"
+    },
+    {
+      "id": 3,
+      "label": "Utility rates",
+      "delta": 2,
+      "icon": "utilities",
+      "affect": "Utilities",
+      "reason": "Peak demand and grid maintenance continue to pressure local utility rates. Latest daily pulse updated Apr 9.",
+      "live": true,
+      "severity": "low",
+      "updatedAt": "2026-04-09T22:27:16.916Z",
+      "market": "US student cost index",
+      "cadence": "daily"
+    },
+    {
+      "id": 4,
+      "label": "Transit fares",
+      "delta": 3,
+      "icon": "transit",
+      "affect": "Transportation",
+      "reason": "Transit systems in major metros are pushing through fare increases and pass adjustments. Latest daily pulse updated Apr 9.",
+      "live": true,
+      "severity": "low",
+      "updatedAt": "2026-04-09T22:27:16.916Z",
+      "market": "US student cost index",
+      "cadence": "daily"
+    },
+    {
+      "id": 5,
+      "label": "Subscription prices",
+      "delta": 5,
+      "icon": "subscriptions",
+      "affect": "Subscriptions",
+      "reason": "Streaming bundles and software plans continue to nudge monthly prices upward. Latest daily pulse updated Apr 9.",
+      "live": true,
+      "severity": "medium",
+      "updatedAt": "2026-04-09T22:27:16.916Z",
+      "market": "US student cost index",
+      "cadence": "daily"
+    }
+  ]
+}
